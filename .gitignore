@@ -1,0 +1,37 @@
+#environment variables
+.env
+.venv
+env/
+venv/
+env.bak/
+venv.bak/
+
+#Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+#jypiter notebook checkpoints
+.ipynb_checkpoints
+
+#IDE files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+#macOS files
+.DS_Store
+Thumbs.db
+
+#log files
+*.log
+logs/
+
+#distribution files
+dist/
+build/
+*.egg-info/
+.eggs/
+*.egg
+

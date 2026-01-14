@@ -13,12 +13,16 @@ __pycache__/
 
 #jypiter notebook checkpoints
 .ipynb_checkpoints
+.ipynb_checkpoints/
+*.ipynb_checkpoints
 
 #IDE files
 .vscode/
 .idea/
 *.sublime-project
 *.sublime-workspace
+*.swp
+*.swo
 
 #macOS files
 .DS_Store
